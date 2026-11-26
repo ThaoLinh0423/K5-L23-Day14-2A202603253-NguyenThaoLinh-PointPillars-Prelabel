@@ -49,3 +49,5 @@ Số đo từ `scripts/pp_prelabel.py --frames d14_<ID>/frames_B.txt --config d1
 - Loại box tốn công sửa nhất ở tập B: Cyclist và Pedestrian
 
 ## 5. Giới hạn
+- Khác biệt giữa dữ liệu: model không được huấn luyện trực tiếp cho Truck/Bus; việc suy ra lớp xe lớn bằng kích thước có thể nhầm hoặc bỏ sót. Dữ liệu cảm biến và phân bố điểm của VF cũng có thể khác dữ liệu huấn luyện.
+- Cần người kiểm tra: vật thể bị che hoặc có ít điểm LiDAR dễ khó phân loại và căn hộp, pre-label không thay thế việc rà nhãn thủ công.
